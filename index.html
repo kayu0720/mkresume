@@ -15,12 +15,12 @@
 
   <!-- 左側 -->
   <aside class="sidebar">
-    <img src="icon.JPG" class="profile">
+    <img src="photos/icon.JPG" class="profile">
 
     <h2 data-zh="郭曉螢" data-en="Kwok Hiu Ying"></h2>
     <p data-zh="出生於香港" data-en="Born in Hong Kong">出生</p>
     <p>2000 / 7 / 20</p>
-    <p data-zh=" 不經歷風雨，怎麼遇見彩虹。" data-en="No cross, no crown."></p>
+    <p data-zh=" 不先經歷風雨，又怎麼遇見彩虹。" data-en="No cross, no crown."></p>
 
     <!-- 語言選單 -->
     <select onchange="changeLang(this.value)" class="lang-select">
@@ -39,136 +39,275 @@
   </aside>
 
   <!-- 右側 -->
+  <div class="content-wrapper">
+  <div class="bg"></div>
   <main class="content">
   <!-- ABOUT ME -->
     <section id="about" class="card">
       <h1 data-zh="關於我" data-en="About Me">關於我</h1>
       <div class="card3">
         <p data-zh="「勇敢的人先享受世界」
-          一不做二不休是我做事的宗旨。
-          喜歡學習和挑戰新事物
-          喜歡觀察身邊的人或事，才能在生活中找到靈感
-          增進自己，便可以讓自己的專長和技能擦出更多火花"
-          data-en="'Brave people experience the world first.'
-                      'Once I decide to do something, I go all in.'
-                      I enjoy learning and taking on new challenges.
-                      I like observing the people and things around me, because that’s how I find inspiration in everyday life.
-                      By constantly improving myself, I can create more sparks between my strengths and skills.">
+          一不做二不休是我做事的宗旨。"
+          data-en="'Brave people experience the world first.''Once I decide to do something, I go all in.'">
           「勇敢的人先享受世界」
           一不做二不休是我做事的宗旨。
-          喜歡學習和挑戰新事物
-          喜歡觀察身邊的人或事，才能在生活中找到靈感
-          增進自己，便可以讓自己的專長和技能擦出更多火花
+        </p>
+        <p data-zh="我喜歡學習和挑戰新事物，也喜歡觀察身邊的人或事。我認為多觀察生活，才能在生活中找到靈感增進自己，便可以讓自己的專長和技能擦出更多火花。"
+          data-en="I like learning and taking on new challenges, and I also enjoy observing the people and things around me. 
+          I believe that by constantly observing life, I can find inspiration to improve myself and create more sparks between my strengths and skills.">喜好
+        </p>
+        <p data-zh="不論我在什麼環境下，我都嘗試突破自己的舒適圈，讓自己成長。不踏出自己的舒適圈，就不會有成長的機會。我期望未來的自己能夠不斷地挑戰自己，去嘗試一些新的事物，在過程中學到的都是屬於自己珍貴的經驗。"
+          data-en="Regardless of the environment I am in, I always try to break out of my comfort zone and attempt new things to promote my growth.">喜好
         </p>
       </div>
+
         <h2 data-zh="喜好" data-en="Interests">喜好</h2>
         <div class="card3">
-          <p data-zh="平常喜歡騎車 , 也喜歡研究車子" data-en="I like riding bikes and researching cars.">喜好</p>
-          <p data-zh="空餘時間喜歡閱讀管理相關書籍" data-en="I like reading books related to management.">喜好</p>
+          <div class="work-img">
+            <img src="photos/hobbies.jpeg" onclick="openModal(this.src)">
+          </div>
+          <p data-zh="平常在閒餘的時間裡喜歡騎車，也喜歡研究車子，在和車子一起的時候是感覺最放鬆的。"
+              data-en="I like riding bikes and researching cars. I feel relax when I'm being with my bike.">喜好</p>
+          <div class="work-img">
+            <a href="https://www.youtube.com/watch?v=_gyultVTesk" target="_blank">
+              <img src="https://img.youtube.com/vi/_gyultVTesk/hqdefault.jpg">
+            </a>
+          </div>
+          <p data-zh="還很在騎車的時候，聽著最喜歡的音樂，心情也會放鬆不少。" data-en="I also like listening to my favorite music while riding my bike, which helps me relax.">喜好</p>
       </div>
     </section>
 
     <!-- SKILLS -->
-    <section id="skills" class="page-section">
-      <h1 data-zh="技能" data-en="Skills">技能</h1>
+    <section id="skills" class="card">
+      <h1 data-zh="技能" data-en="Skills">Skills</h1>
 
+      <div class="skills-container">
 
-      <div class="skill-row">
+        <!-- 左邊 -->
+        <div class="skills-column">
+          <h3 data-zh="前端技能" data-en="Frontend">Frontend</h3>
 
-        <div class="skill-item">
-          <div class="pie" data-percent="85" style="--percent:85;"></div>
-          <p class="skill-text">ADOBE Premiere Pro<br><span>85%</span></p>
+          <div class="skill">
+            <div class="skill-info">
+              <span>HTML / CSS</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill htmlcss"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-info">
+              <span>MY SQL</span>
+              <span>75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill mysql"></div>
+            </div>
+          </div>
+          <br>
+
+          <h3 data-zh="程式設計" data-en="Programming">Programming</h3>
+
+          <div class="skill">
+            <div class="skill-info">
+              <span>Java</span>
+              <span>60%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill java"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-info">
+              <span>Python</span>
+              <span>65%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill python"></div>
+            </div>
+          </div>
         </div>
 
-        <div class="skill-item">
-          <div class="pie" data-percent="50" style="--percent:50;"></div>
-          <p class="skill-text">ADOBE After Effect<br><span>50%</span></p>
-        </div>
+        <!-- 右邊 -->
+        <div class="skills-column">
+          <h3 data-zh="語言" data-en="Languages">Languages</h3>
 
-        <div class="skill-item">
-          <div class="pie" data-percent="70" style="--percent:70;"></div>
-          <p class="skill-text">ADOBE Illustrator<br><span>70%</span></p>
-        </div>
+          <div class="skill">
+            <div class="skill-info">
+              <span data-zh="粵語" data-en="Cantonese">粵語</span>
+              <span>100%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill cantonese"></div>
+            </div>
+          </div>
 
-        <div class="skill-item">
-          <div class="pie" data-percent="60" style="--percent:60;"></div>
-          <p class="skill-text">HTML<br><span>60%</span></p>
-        </div>
+          <div class="skill">
+            <div class="skill-info">
+              <span data-zh="國語" data-en="Mandarin">國語</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill mandarin"></div>
+            </div>
+          </div>
 
-        <div class="skill-item">
-          <div class="pie" data-percent="60" style="--percent:60;"></div>
-          <p class="skill-text">Python<br><span>60%</span></p>
+          <div class="skill">
+            <div class="skill-info">
+              <span data-zh="英語" data-en="English">英語</span>
+              <span>75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill english"></div>
+            </div>
+          </div>
+
+          <h3 data-zh="其他" data-en="Other Skills">Other Skills</h3>
+
+          <div class="skill">
+            <div class="skill-info">
+              <span data-zh="中文打字(倉頡)" data-en="Chinese Typing (Cangjie)">中文打字(倉頡)</span>
+              <span>60%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill cantonesetype"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-info">
+              <span data-zh="英文打字" data-en="English Typing">英文打字</span>
+              <span>65%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill englishtype"></div>
+            </div>
+          </div>
         </div>
 
       </div>
-
-      <p>HTML</p>
-      <div class="bar"><div class="fill" style="width: 80%"></div></div>
-
-      <p>CSS</p>
-      <div class="bar"><div class="fill" style="width: 75%"></div></div>
     </section>
+
 
     <!-- WORKS -->
     <section id="works" class="card">
       <h1 data-zh="作品" data-en="Works">作品</h1>
 
-      <div class="grid">
-        <div class="card2">
-          <img src="https://picsum.photos/400/300?random=1">
-          <p data-zh="作品一" data-en="Project 1">作品一</p>
+        <div class="card3">
+          <div class="work-img">
+            <img src="photos/works.jpeg" onclick="openModal(this.src)">
+          </div>
+
+          <div class="work-text">
+            <h3 data-zh="識惜識食" data-en="Save Food">作品一</h3>
+            <p>2022 / 02</p>
+            <h4 data-zh="社區專案" data-en="Community Project">專題類型</h4>
+            <p data-zh="此專案須設計一個能夠幫助社區的裝置，並且在社區中進行測試和改進。"
+              data-en="This project requires designing a device that can help the community, and testing and improving it within the community.">
+            </p>
+            <p data-zh="我們設計了一個社區裝置，旨在促進社區居民之間的交流和互動。這個裝置是一個有關即使食品過期了也並不代表就把它丟掉了，還是可以吃的裝置。它的主要功能是讓居民能夠分享和交換即將過期但仍然可食用的食品，從而減少浪費並促進社區的可持續發展。"
+              data-en="We designed a community device aimed at promoting communication and interaction among community residents. This device is about food that has expired but is still edible. Its main function is to allow residents to share and exchange food that is about to expire but is still safe to eat, thereby reducing waste and promoting the sustainable development of the community.">
+            </p>
+          </div>
+        </div>
+        
+        <div class="card3">
+          <div class="work-img">
+            <img src="photos/自談自暢.jpg" onclick="openModal(this.src)">
+          </div>
+            <h3 data-zh="自談自𣈱" data-en="Talking to yourself">作品二</h3>
+            <p>2024 / 12</p>
+            <h4 data-zh="畢業專題" data-en="Graduation Project">專題類型</h4>
+            <p data-zh="我們小組希望透過結合AI與心理學，我們希望可以開發出一個能夠幫助使用者更好理解和管理自己情緒的系統。" 
+              data-en="This is a graduation project, and our team hopes to combine AI and psychology to develop a system that can help users better understand and manage their emotions.">
+            </p>
+            <p data-zh="因此我們設計了一個名為「自談自𣈱」的系統，這個系統利用人工智能技術來分析和理解使用者的情緒狀態，並提供相應的建議和支持。使用者可以通過與系統進行對話，分享自己的感受和想法，系統會根據使用者的輸入來識別情緒，並提供適當的回應和建議，幫助使用者更好地理解和管理自己的情緒。" 
+              data-en="Therefore, we designed a system called "Talking to yourself". This system uses artificial intelligence technology to analyze and understand the user's emotional state and provide corresponding suggestions and support. Users can interact with the system by sharing their feelings and thoughts. The system will identify emotions based on user input and provide appropriate responses and suggestions to help users better understand and manage their emotions.">
+            </p>
         </div>
 
-        <div class="card2">
-          <img src="https://picsum.photos/400/300?random=2">
-          <p data-zh="作品二" data-en="Project 2">作品二</p>
+        <div class="card3">
+          <div class="work-img">
+            <img src="photos/works2.png" onclick="openModal(this.src)">
+          </div>
+            <h3 data-zh="購物網站" data-en="Shopping Website">作品三</h3>
+            <p>2025 / 12</p>
+            <h4 data-zh="多媒體程式設計課程期末專案" data-en="Multimedia Programming Course Final Project">專題類型</h4>
+            <p data-zh="此專案須設計一個功能完善的購物網站，提供用戶便捷的線上購物的網頁。"
+              data-en="This is a final project for the multimedia programming course, requiring the design of a fully functional shopping website.">
+            </p>
+            <p data-zh="我們設計了一個有關相機販賣的網站, 提供用戶便捷的線上購物體驗。網站包含多種相機產品，並提供詳細的產品資訊和圖片展示。用戶可以輕鬆瀏覽不同類型的相機，選擇心儀的產品並加入購物車。網站還提供安全的支付系統，確保用戶的交易安全和隱私保護。此外，我們還設計了用戶評價和評論功能，讓用戶可以分享他們的購買體驗和對產品的評價，幫助其他用戶做出更明智的購買決策。"
+              data-en="We designed a shopping website for camera sales, providing users with a convenient online shopping experience. The website includes various camera products and offers detailed product information and image displays. Users can easily browse different types of cameras, select their desired products, and add them to the shopping cart. The website also provides a secure payment system to ensure transaction safety and privacy protection. Additionally, we designed user review and comment features, allowing users to share their purchasing experiences and product reviews, helping other users make more informed buying decisions.">
+            </p>
         </div>
-      </div>
+
     </section>
 
 <!-- EXPERIENCE -->
     <section id="experience" class="card">
-<h1 data-zh="工作經歷" data-en="Working Experience">工作經歷 Experience</h1>
-<h2 data-zh="香港工作經歷" data-en="Experience in HongKong">Experience</h2>
+      <h1 data-zh="工作經歷" data-en="Working Experience">工作經歷 Experience</h1>
+      <h2 data-zh="香港工作經歷" data-en="Experience in HongKong">Experience</h2>
 
-  <div class="card3">
-    <h3 class="exp-position" data-zh="木衛二鑄茶所" data-en="EUROPA TEA FOINDRY">木衛二鑄茶所 EUROPA TEA FOINDRY (PT)</h3>
-    <p data-zh="工讀" data-en="Part-time">職位</p>
-    <p class="exp-time">2018 / 07 － 2018 / 08</p>
-    <p data-zh="擔任店內調飲人員，負責為顧客製作各類飲品" data-en="As a bartender in the shop and make the drinks for customers.">工作內容</p>
-  </div>
+        <div class="card3">
+          <h3 class="exp-position" data-zh="木衛二鑄茶所" data-en="EUROPA TEA FOINDRY">木衛二鑄茶所 EUROPA TEA FOINDRY (PT)</h3>
+          <p data-zh="工讀" data-en="Part-time">職位</p>
+          <p class="exp-time">2018 / 07 － 2018 / 08</p>
+          <p data-zh="擔任店內調飲人員，負責為顧客製作各類飲品" data-en="As a bartender in the shop and make the drinks for customers.">工作內容</p>
+        </div>
 
-  <div class="card3">
-    <h3 data-zh="ASIRI CAFE" data-en="ASIRI CAFE">ASIRI CAFE (PT)</h3>
-    <p class="exp-time">2019 / 06 － 2019 / 08</p>
-    <p data-zh="協助客人點單與處理訂單事務" data-en="Assist customers with ordering and handle order-related tasks.">工作內容</p>
-  </div>
+        <div class="card3">
+          <h3 data-zh="ASIRI CAFE" data-en="ASIRI CAFE">ASIRI CAFE (PT)</h3>
+          <p class="exp-time">2019 / 06 － 2019 / 08</p>
+          <p data-zh="協助客人點單與處理訂單事務" data-en="Assist customers with ordering and handle order-related tasks.">工作內容</p>
+        </div>
 
-  <div class="card3">
-    <h3 data-zh="第一太平戴維斯(香港)" data-en="SAVILLS PROPERTY MANAGEMENT LIMITED (HONG KONG)">SAVILLS PROPERTY MANAGEMENT LIMITED (FT)</h3>
-    <p class="exp-time">2019 / 04 / 01 － 2019 / 04 / 31</p>
-    <p data-zh="- 負責前台與大廳的顧客服務" data-en="- Responsible for the front desk and main lobby customer service"></p>
-    <p data-zh="- 以專業態度接聽電話並做好訊息紀錄" data-en="- Handle telephone manner and take message"></p>
-    <p data-zh="- 負責文件掃描與歸檔" data-en="- Responsible for the document scanning and filing"></p>
-    <p data-zh="- 每日進行兩次例行巡查並完成相關紀錄" data-en="- Responsible for the routine patrol job duties twice per day"></p>
-  </div>
-  <br>
-  <h2 data-zh="台灣工作經歷" data-en="Experience in Taiwan">Experience</h2>
+        <div class="card3">
+          <h3 data-zh="第一太平戴維斯(香港)" data-en="SAVILLS PROPERTY MANAGEMENT LIMITED (HONG KONG)">SAVILLS PROPERTY MANAGEMENT LIMITED (FT)</h3>
+          <p class="exp-time">2019 / 04 / 01 － 2019 / 04 / 31</p>
+          <p data-zh="- 負責前台與大廳的顧客服務" data-en="- Responsible for the front desk and main lobby customer service"></p>
+          <p data-zh="- 以專業態度接聽電話並做好訊息紀錄" data-en="- Handle telephone manner and take message"></p>
+          <p data-zh="- 負責文件掃描與歸檔" data-en="- Responsible for the document scanning and filing"></p>
+          <p data-zh="- 每日進行兩次例行巡查並完成相關紀錄" data-en="- Responsible for the routine patrol job duties twice per day"></p>
+        </div>
+        <br>
+        <h2 data-zh="台灣工作經歷" data-en="Experience in Taiwan">Experience</h2>
 
-  <div class="card3">
-    <h3 class="exp-position" data-zh="木衛二鑄茶所" data-en="EUROPA TEA FOINDRY">木衛二鑄茶所 EUROPA TEA FOINDRY (PT)</h3>
-    <p data-zh="工讀" data-en="Part-time">職位</p>
-    <p class="exp-time">2018 / 07 － 2018 / 08</p>
-    <p data-zh="擔任店內調飲人員，負責為顧客製作各類飲品" data-en="As a bartender in the shop and make the drinks for customers.">工作內容</p>
-  </div>
+        <div class="card3">
+          <h3 data-zh="極限騎士專賣" data-en="EXSHOP / EXVIBE">EXSHOP</h3>
+          <p data-zh="儲備幹部" data-en="Management Associate">職位</p>
+          <p data-zh="2025 / 04 － 現職中" data-en="2025 / 04 － NOW">2025 / 04 － 在職中</p>
+          <p data-zh="確保門市運作正常" data-en="Ensure smooth operation of the store">工作內容</p>
+          <p data-zh="管理門市人員及培訓人員" data-en="Manage store staff and train employees">工作內容</p>
+          <p data-zh="協助客人點單與處理訂單事務" data-en="Assist customers with ordering and handle order-related tasks.">工作內容</p>
+        </div>
+        <br>
+        <h2 data-zh="其他經歷" data-en="Other Experience">Experience</h2>
 
-  <div class="card3">
-    <h3 data-zh="極限騎士專賣" data-en="EXSHOP / EXVIBE">EXSHOP</h3>
-    <p data-zh="儲備幹部" data-en="Management Associate">職位</p>
-    <p data-zh="2025 / 04 － 現職中" data-en="2025 / 04 － NOW">2025 / 04 － 現職中</p>
-    <p data-zh="協助客人點單與處理訂單事務" data-en="Assist customers with ordering and handle order-related tasks.">工作內容</p>
-  </div>
-      
+        <div class="card3">
+          <div class="work-img">
+            <img src="photos/otherexp.jpg" onclick="openModal(this.src)">
+          </div>
+          <h3 class="exp-position" data-zh="香港國際時裝秀" data-en="Hong Kong International Fashion Show">香港國際時裝秀 Hong Kong International Fashion Show (PT)</h3>
+          <p data-zh="實習生" data-en="Intern">職位</p>
+          <p class="exp-time">2019 / 01 － 2019 / 03</p>
+          <p data-zh="與業界知名香港時裝設計師 - 楊展合作，參與時裝秀的籌備與執行"
+            data-en="Collaborated with renowned Hong Kong fashion designers, Yeung Chin, and participated in the preparation and execution of the fashion show.">工作內容</p>
+        </div>
+
+        <div class="card3">
+          <div class="work-img">
+            <img src="photos/otherexp1.jpeg" onclick="openModal(this.src)">
+          </div>
+          <h3 data-zh="篠原明理建築設計事務所: 對話練習工作坊" data-en="office m-sa: Dialogue Exercise Workshop">篠原明理建築設計事務所:對話練習工作坊</h3>
+          <p data-zh="2018 / 12 － 2019 / 06" data-en="2018 / 12 － 2019 / 06">2018 / 12 － 2019 / 06</p>
+          <p data-zh="參與日本建築師作品 '對話練習'。建築師的辦公室被稱為「事務所」(practice)，因為建築師的事務，就是不斷從實踐中做練習。篠原明理建築設計事務所的建築師正與香港兆基創意書院合作，與書院師生同行，開展對話。在建築師的「事務」日常練習中，「工作坊」 是連結客戶、社區、承建商和職員的橋樑。通過項目的工作坊，他們不僅為客戶設計，更能連結不同的持份者，令人與人、人與空間之間的關係更緊密。"
+          data-en="Participate in 'Dialogue Exercise' on Japanese Architects' Works. The architect's office is called a "practice" because the architect's business is to practice through practice. Architects from Akari Shinohara Architects are cooperating with the Hong Kong Shau Kee College of Creativity to engage in dialogue with teachers and students of the college. In the daily practice of architects' "work", "workshop" is a bridge connecting clients, communities, contractors and staff. Through project workshops, they not only design for clients, but also connect different stakeholders, creating a closer relationship between people and between people and space.">工作內容</p>
+        </div>
+    </section>
+
     <!-- EDUCATION -->
     <section id="education" class="card">
       <h1 data-zh="學歷" data-en="Education">學歷</h1>
@@ -180,9 +319,7 @@
       </div>
     </section>
 
-
-</section>
-
+    <!-- CONTACT -->
     <section id="contact" class="card">
       <h1 data-zh="聯絡" data-en="Contact">聯絡</h1>
       <p data-zh="私人電郵" data-en="Private Email">Private Email: </p><a href="mailto:hiuyingkwok@gmail.com">hiuyingkwok@gmail.com</a><br>
@@ -193,6 +330,11 @@
   </main>
 
 </div>
+
+<footer>
+  <p>Copyright © 2026 Kwok Hiu Ying Resume</p>
+</footer>
+
 
 <script>
 function changeLang(lang) {
