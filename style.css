@@ -211,7 +211,7 @@ Card3 = 文字區塊
 }
 
 .work-img img:hover {
-  transform: scale(1.5) translateX(-20px);
+  transform: scale(1.25) translateX(-20px);
   position: relative;
   z-index: 10;
 
@@ -235,4 +235,62 @@ footer {
   background-color: rgb(218, 241, 249);
   color: #5f94ad;
   text-align: center;
+}
+
+/*手機排版*/
+@media (max-width: 768px) {
+
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .sidebar nav a {
+    display: inline-block;
+    margin: 10px;
+  }
+
+  .content {
+    margin-left: 0;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .card {
+    margin: 20px 10px;
+    padding: 20px;
+  }
+
+  .work-item {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .work-img {
+    width: 100%;
+    flex: none;
+  }
+
+  .work-img img,
+  .work-img iframe {
+    width: 100%;
+    height: auto;
+  }
+
+  .work-text {
+    width: 100%;
+  }
+ 
+  .skills-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
 }
