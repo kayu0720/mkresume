@@ -1,0 +1,194 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 整體排版 */
+.container {
+  display: flex;
+  background-color: #ffffff;
+  color: #5f94ad;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* 左側 */
+.sidebar {
+  width: 300px;
+  padding: 40px;
+  box-sizing: border-box;
+  position: fixed;
+  background-color: rgb(218, 241, 249);
+  text-align: left;
+}
+
+.profile {
+  width: 180px;
+  height: 180px;       
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px 0;
+  border: 7px solid #94c9e1;
+}
+
+.sidebar h2 {
+  margin-top: 10px;
+  color:#5f94ad;
+}
+
+.sidebar nav a {
+  display: block;
+  margin: 50px 30px; 
+  color: #5f94ad;
+  text-decoration: none;
+}
+
+.sidebar nav a:hover {
+  color: #345260;
+}
+
+/* 語言選單 */
+.lang-select {
+  margin: 15px 0;
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* 右側 */
+.content {
+  margin-left: 350px;
+  padding: 20px;
+}
+
+/* 區塊 */
+section {
+  margin-bottom: 60px;
+}
+
+/*技能條*/
+.page-section {
+  background: var(--panel);
+  border-radius: 18px;
+  padding: 20px 30px;
+  margin: 40px 20px;
+  border: 1px solid var(--line);
+  background-color: rgb(233, 247, 252);
+}
+
+.page-section h2 {
+  margin-top: 0;
+  font-size: 28px;
+  color: var(--text-h);
+}
+
+/* ==============================
+   Skills – Pie Charts 一字排
+============================== */
+.skill-row {
+  display: flex;
+  gap: 40px;
+  overflow-x: auto;
+  padding: 15px 0;
+}
+
+.skill-item {
+  text-align: center;
+  min-width: 140px;
+}
+
+.pie {
+  --percent: 70;
+  --c: #5f94ad;
+
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: conic-gradient(var(--c) calc(var(--percent) * 1%), #eaeeef 0);
+  position: relative;
+}
+
+.pie::before {
+  content: attr(data-percent) "%";
+  position: absolute;
+  width: 70%;
+  height: 70%;
+  background: white;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-sub);
+  font-weight: 600;
+}
+
+.skill-text {
+  margin-top: 10px;
+  font-size: 16px;
+  color: var(--text-sub);
+}
+
+.bar {
+  background: #ddd;
+  height: 8px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.fill {
+  background: #333;
+  height: 100%;
+  border-radius: 5px;
+}
+
+/* 作品區 */
+.grid {
+  display: flex;
+  gap: 20px;
+}
+
+/*
+Card = 大區塊
+Card2 = 作品區區塊
+Card3 = 文字區塊
+*/
+.card2 {
+  width: 200px;
+}
+
+.card2 img {
+  width: 100%;
+}
+
+.card {
+  background-color: rgb(233, 247, 252);
+  border-radius: 18px;
+  padding: 20px 30px;
+  margin: 40px 20px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+.card3 {
+  background: rgb(246, 250, 251);
+  border-radius: 14px;
+  padding: 20px 24px;
+  border: 1px solid var(--line);
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/*Href 文字顏色*/
+a {
+  color: #5f94ad;
+  text-decoration: none;
+}
+a:hover {
+  color: #345260;
+}

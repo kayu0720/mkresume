@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>個人作品集</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- 左側 -->
+  <aside class="sidebar">
+    <img src="icon.JPG" class="profile">
+
+    <h2 data-zh="郭曉螢" data-en="Kwok Hiu Ying"></h2>
+    <p data-zh="出生於香港" data-en="Born in Hong Kong">出生</p>
+    <p>2000 / 7 / 20</p>
+    <p data-zh=" 不經歷風雨，怎麼遇見彩虹。" data-en="No cross, no crown."></p>
+
+    <!-- 語言選單 -->
+    <select onchange="changeLang(this.value)" class="lang-select">
+      <option value="zh">中文</option>
+      <option value="en">English</option>
+    </select>
+
+    <nav>
+      <a href="#about" data-zh="關於" data-en="About">關於</a>
+      <a href="#skills" data-zh="技能" data-en="Skills">技能</a>
+      <a href="#works" data-zh="作品" data-en="Works">作品</a>
+      <a href="#experience" data-zh="經歷" data-en="Experience">經歷</a>
+      <a href="#education" data-zh="學歷" data-en="Education">學歷</a>
+      <a href="#contact" data-zh="聯絡" data-en="Contact">聯絡</a>
+    </nav>
+  </aside>
+
+  <!-- 右側 -->
+  <main class="content">
+  <!-- ABOUT ME -->
+    <section id="about" class="card">
+      <h1 data-zh="關於我" data-en="About Me">關於我</h1>
+      <div class="card3">
+        <p data-zh="「勇敢的人先享受世界」
+          一不做二不休是我做事的宗旨。
+          喜歡學習和挑戰新事物
+          喜歡觀察身邊的人或事，才能在生活中找到靈感
+          增進自己，便可以讓自己的專長和技能擦出更多火花"
+          data-en="'Brave people experience the world first.'
+                      'Once I decide to do something, I go all in.'
+                      I enjoy learning and taking on new challenges.
+                      I like observing the people and things around me, because that’s how I find inspiration in everyday life.
+                      By constantly improving myself, I can create more sparks between my strengths and skills.">
+          「勇敢的人先享受世界」
+          一不做二不休是我做事的宗旨。
+          喜歡學習和挑戰新事物
+          喜歡觀察身邊的人或事，才能在生活中找到靈感
+          增進自己，便可以讓自己的專長和技能擦出更多火花
+        </p>
+      </div>
+        <h2 data-zh="喜好" data-en="Interests">喜好</h2>
+        <div class="card3">
+          <p data-zh="平常喜歡騎車 , 也喜歡研究車子" data-en="I like riding bikes and researching cars.">喜好</p>
+          <p data-zh="空餘時間喜歡閱讀管理相關書籍" data-en="I like reading books related to management.">喜好</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="page-section">
+      <h1 data-zh="技能" data-en="Skills">技能</h1>
+
+
+      <div class="skill-row">
+
+        <div class="skill-item">
+          <div class="pie" data-percent="85" style="--percent:85;"></div>
+          <p class="skill-text">ADOBE Premiere Pro<br><span>85%</span></p>
+        </div>
+
+        <div class="skill-item">
+          <div class="pie" data-percent="50" style="--percent:50;"></div>
+          <p class="skill-text">ADOBE After Effect<br><span>50%</span></p>
+        </div>
+
+        <div class="skill-item">
+          <div class="pie" data-percent="70" style="--percent:70;"></div>
+          <p class="skill-text">ADOBE Illustrator<br><span>70%</span></p>
+        </div>
+
+        <div class="skill-item">
+          <div class="pie" data-percent="60" style="--percent:60;"></div>
+          <p class="skill-text">HTML<br><span>60%</span></p>
+        </div>
+
+        <div class="skill-item">
+          <div class="pie" data-percent="60" style="--percent:60;"></div>
+          <p class="skill-text">Python<br><span>60%</span></p>
+        </div>
+
+      </div>
+
+      <p>HTML</p>
+      <div class="bar"><div class="fill" style="width: 80%"></div></div>
+
+      <p>CSS</p>
+      <div class="bar"><div class="fill" style="width: 75%"></div></div>
+    </section>
+
+    <!-- WORKS -->
+    <section id="works" class="card">
+      <h1 data-zh="作品" data-en="Works">作品</h1>
+
+      <div class="grid">
+        <div class="card2">
+          <img src="https://picsum.photos/400/300?random=1">
+          <p data-zh="作品一" data-en="Project 1">作品一</p>
+        </div>
+
+        <div class="card2">
+          <img src="https://picsum.photos/400/300?random=2">
+          <p data-zh="作品二" data-en="Project 2">作品二</p>
+        </div>
+      </div>
+    </section>
+
+<!-- EXPERIENCE -->
+    <section id="experience" class="card">
+<h1 data-zh="工作經歷" data-en="Working Experience">工作經歷 Experience</h1>
+<h2 data-zh="香港工作經歷" data-en="Experience in HongKong">Experience</h2>
+
+  <div class="card3">
+    <h3 class="exp-position" data-zh="木衛二鑄茶所" data-en="EUROPA TEA FOINDRY">木衛二鑄茶所 EUROPA TEA FOINDRY (PT)</h3>
+    <p data-zh="工讀" data-en="Part-time">職位</p>
+    <p class="exp-time">2018 / 07 － 2018 / 08</p>
+    <p data-zh="擔任店內調飲人員，負責為顧客製作各類飲品" data-en="As a bartender in the shop and make the drinks for customers.">工作內容</p>
+  </div>
+
+  <div class="card3">
+    <h3 data-zh="ASIRI CAFE" data-en="ASIRI CAFE">ASIRI CAFE (PT)</h3>
+    <p class="exp-time">2019 / 06 － 2019 / 08</p>
+    <p data-zh="協助客人點單與處理訂單事務" data-en="Assist customers with ordering and handle order-related tasks.">工作內容</p>
+  </div>
+
+  <div class="card3">
+    <h3 data-zh="第一太平戴維斯(香港)" data-en="SAVILLS PROPERTY MANAGEMENT LIMITED (HONG KONG)">SAVILLS PROPERTY MANAGEMENT LIMITED (FT)</h3>
+    <p class="exp-time">2019 / 04 / 01 － 2019 / 04 / 31</p>
+    <p data-zh="- 負責前台與大廳的顧客服務" data-en="- Responsible for the front desk and main lobby customer service"></p>
+    <p data-zh="- 以專業態度接聽電話並做好訊息紀錄" data-en="- Handle telephone manner and take message"></p>
+    <p data-zh="- 負責文件掃描與歸檔" data-en="- Responsible for the document scanning and filing"></p>
+    <p data-zh="- 每日進行兩次例行巡查並完成相關紀錄" data-en="- Responsible for the routine patrol job duties twice per day"></p>
+  </div>
+  <br>
+  <h2 data-zh="台灣工作經歷" data-en="Experience in Taiwan">Experience</h2>
+
+  <div class="card3">
+    <h3 class="exp-position" data-zh="木衛二鑄茶所" data-en="EUROPA TEA FOINDRY">木衛二鑄茶所 EUROPA TEA FOINDRY (PT)</h3>
+    <p data-zh="工讀" data-en="Part-time">職位</p>
+    <p class="exp-time">2018 / 07 － 2018 / 08</p>
+    <p data-zh="擔任店內調飲人員，負責為顧客製作各類飲品" data-en="As a bartender in the shop and make the drinks for customers.">工作內容</p>
+  </div>
+
+  <div class="card3">
+    <h3 data-zh="極限騎士專賣" data-en="EXSHOP / EXVIBE">EXSHOP</h3>
+    <p data-zh="儲備幹部" data-en="Management Associate">職位</p>
+    <p data-zh="2025 / 04 － 現職中" data-en="2025 / 04 － NOW">2025 / 04 － 現職中</p>
+    <p data-zh="協助客人點單與處理訂單事務" data-en="Assist customers with ordering and handle order-related tasks.">工作內容</p>
+  </div>
+      
+    <!-- EDUCATION -->
+    <section id="education" class="card">
+      <h1 data-zh="學歷" data-en="Education">學歷</h1>
+      <div class="card3">
+        <p data-zh="2012/9 - 2015/6　中華傳道會劉永生中學" data-en="2012/9 - 2015/6　CNEC Lau Wing Sang Secondary School">2012/9 - 2015/6　中華傳道會劉永生中學</p>
+        <p data-zh="2016/9 - 2019/6　香港兆基創意書院　空間研習" data-en="2016/9 - 2019/6　HKICC Lee Shau Kee School of Creativity, Major in Spatial Studies">2016/9 - 2019/6　香港兆基創意書院　空間研習</p>
+        <p data-zh="2020/9 - 2021/8　香港專業教育學院" data-en="2020/9 - 2021/8　Hong Kong Institute of Vocational Education, Major in Design">2020/9 - 2021/8　香港專業教育學院</p>
+        <p data-zh="2021/9 - 至今　　　中原大學 資訊管理學系" data-en="2021/9 - NOW　　　Chung Yuan Christian University, Department of Information Management">2021/9 - 至今　　中原大學 資訊管理學系</p>
+      </div>
+    </section>
+
+
+</section>
+
+    <section id="contact" class="card">
+      <h1 data-zh="聯絡" data-en="Contact">聯絡</h1>
+      <p data-zh="私人電郵" data-en="Private Email">Private Email: </p><a href="mailto:hiuyingkwok@gmail.com">hiuyingkwok@gmail.com</a><br>
+      <p data-zh="工作電郵" data-en="Work Email">Work Email: </p><a href="mailto:michelle.kwok@exshop.com.tw">michelle.kwok@exshop.com.tw</a><br>
+      <p data-zh="電話" data-en="Phone">Tel: </p><a href="tel:+886913517987">+886 913 517 987</a>
+    </section>
+
+  </main>
+
+</div>
+
+<script>
+function changeLang(lang) {
+  localStorage.setItem("lang", lang);
+
+  const elements = document.querySelectorAll("[data-zh]");
+  elements.forEach(el => {
+    el.textContent = el.dataset[lang];
+  });
+}
+
+window.onload = () => {
+  const savedLang = localStorage.getItem("lang") || "zh";
+  document.querySelector(".lang-select").value = savedLang;
+  changeLang(savedLang);
+};
+</script>
+
+</body>
+</html>
